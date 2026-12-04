@@ -3,8 +3,8 @@ class Bee < Formula
   homepage "https://tractat-us.github.io/bee/"
   # Bumped by tractat-us/bee's brew-release workflow on each v<x.y.z> tag. bee is public, so the
   # tarball comes from bee's own release, not a mirror here (fgn mirrors because it is internal).
-  url "https://github.com/tractat-us/bee/releases/download/v0.4.4/bee-0.4.4.tar.gz"
-  sha256 "7029b5f8ea4045a876581f8fb70d5a01835334279bdb44f33c83c13c5dd433f0"
+  url "https://github.com/tractat-us/bee/releases/download/v0.4.5/bee-0.4.5.tar.gz"
+  sha256 "43412bebc6a77512a3d2dc260dd7676b7daf99f3feb66f7b55577fe3335559dc"
   license "AGPL-3.0-only"
 
   # One tarball for every platform: the host and the bridge are plain JVM jars.
