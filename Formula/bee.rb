@@ -17,6 +17,9 @@ class Bee < Formula
     %w[bee-up bee-join bee-session-start-hook].each do |cmd|
       (bin/cmd).write_env_script opt_libexec/cmd, Language::Java.java_home_env("25")
     end
+    # The bridge, so a teammate's `claude mcp add … -- bee-mcp` (the line a LAN board's page offers)
+    # finds it on the PATH.
+    (bin/"bee-mcp").write_env_script opt_libexec/"bee-mcp/bin/bee-mcp", Language::Java.java_home_env("25")
   end
 
   def caveats
@@ -30,6 +33,7 @@ class Bee < Formula
   end
 
   test do
+    assert_predicate bin/"bee-mcp", :executable?
     port = free_port
     ENV["BEE_HOME"] = (testpath/"home").to_s
     ENV["BEE_NO_OPEN"] = "1"
